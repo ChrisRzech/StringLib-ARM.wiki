@@ -20,14 +20,6 @@
 ### concat
 - Concatenates a string at the end of another string
 
-###### Pre-condition
-``R1``: String to Add to
-
-``R2``: String to Add
-
-###### Post-condition
-``R1``: Concatenated string
-
 | Register | Pre-condition    | Post-condition      |
 | -------- | ---------------- | ------------------- |
 | R1       | String to add to | Concatenated string |
@@ -38,24 +30,21 @@
 ### copy
 - Creates a new string that is identical to the input string
 
-###### Pre-condition
-``R1``: String
-
-###### Post-condition
-``R0``: New string
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | New string     |
+| R1       | String        | --             |
 ***
 
 ***
 ### endsWith
 - Checks whether a string contains a substring that is equal to another string at the end
 
-###### Pre-condition
-``R1``: String to check
-
-``R2``: Substring
-
-###### Post-condition
-``R0``: Boolean
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Boolean        |
+| R1       | String        | --             |
+| R2       | Substring     | --             |
 ***
 
 ***
@@ -63,13 +52,11 @@
 - Checks whether a string is equal to another string
 - Case-sensitive
 
-###### Pre-condition
-``R1``: String A
-
-``R2``: String B
-
-###### Post-condition
-``R0``: Boolean
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Boolean        |
+| R1       | String A      | --             |
+| R2       | String B      | --             |
 ***
 
 ***
@@ -77,67 +64,56 @@
 - Checks whether a string is equal to another string
 - Not case-sensitive
 
-###### Pre-condition
-``R1``: String A
-
-``R2``: String B
-
-###### Post-condition
-``R0``: Boolean
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Boolean        |
+| R1       | String A      | --             |
+| R2       | String B      | --             |
 ***
 
 ***
 ### indexOf_1
 - Returns the index of the first occurrence of a specified character
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Character
-
-###### Post-condition
-``R0``: Index
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Index          |
+| R1       | String        | --             |
+| R2       | Character     | --             |
 ***
 
 ***
 ### indexOf_2
 - Returns the index of the first occurrence of a specified character starting at a given index
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Character
-
-``R3``: Starting index
-
-###### Post-condition
-``R0``: Index
+| Register | Pre-condition  | Post-condition |
+| -------- | -------------- | -------------- |
+| R0       | --             | Index          |
+| R1       | String         | --             |
+| R2       | Character      | --             |
+| R3       | Starting index | --             |
 ***
 
 ***
 ### indexOf_3
 - Returns the index of the first occurrence of a specified substring
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Substring
-
-###### Post-condition
-``R0``: Index
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Index          |
+| R1       | String        | --             |
+| R2       | Substring     | --             |
 ***
 
 ***
 ### lastIndexOf_1
 - Returns the index of the last occurrence of a specified character
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Character
-
-###### Post-condition
-``R0``: Index
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Index          |
+| R1       | String        | --             |
+| R2       | Character     | --             |
 ***
 
 ***
@@ -153,7 +129,13 @@
 
 ###### Post-condition
 ``R0``: Index
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Index          |
+| R1       | String        | --             |
+| R2       | Character     | --             |
 ***
+
 
 ***
 ### lastIndexOf_3
