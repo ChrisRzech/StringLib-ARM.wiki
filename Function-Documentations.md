@@ -48,6 +48,7 @@
 
 ###### Pre-condition
 ``R1``: String to check
+
 ``R2``: Substring
 
 ###### Post-condition
@@ -61,6 +62,7 @@
 
 ###### Pre-condition
 ``R1``: String A
+
 ``R2``: String B
 
 ###### Post-condition
@@ -74,6 +76,7 @@
 
 ###### Pre-condition
 ``R1``: String A
+
 ``R2``: String B
 
 ###### Post-condition
@@ -86,6 +89,7 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Character
 
 ###### Post-condition
@@ -98,7 +102,9 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Character
+
 ``R3``: Starting index
 
 ###### Post-condition
@@ -111,6 +117,7 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Substring
 
 ###### Post-condition
@@ -123,6 +130,7 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Character
 
 ###### Post-condition
@@ -135,7 +143,9 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Character
+
 ``R3``: Starting index
 
 ###### Post-condition
@@ -148,6 +158,7 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Substring
 
 ###### Post-condition
@@ -179,7 +190,9 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Old character
+
 ``R3``: New character
 ***
 
@@ -189,6 +202,7 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Substring
 
 ###### Post-condition
@@ -201,7 +215,9 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Substring
+
 ``R3``: Starting index
 
 ###### Post-condition
@@ -214,7 +230,9 @@
 
 ###### Pre-condition
 ``R1``: String
+
 ``R2``: Starting index
+
 ``R3``: Ending index
 
 ###### Post-condition
