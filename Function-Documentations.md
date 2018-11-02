@@ -5,6 +5,8 @@
 *Note 2: When passing a string, the value in the register is the address in memory.*
 
 ***
+***
+
 ### charAt
 - Returns a character at a given index
 - If the requested index is larger than the string size, overflow flag is set (``V-Flag = 1``)
