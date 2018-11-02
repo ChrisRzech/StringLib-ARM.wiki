@@ -1,4 +1,4 @@
-*Note 0: The following functions should be preceded with a ``string_`` when used.*
+*Note 0: The following functions must be preceded with a ``string_`` when used.*
 
 *Note 1: ``Rx`` is a register, where ``x`` is the register number.*
 
@@ -9,13 +9,11 @@
 - Returns a character at a given index
 - If the requested index is larger than the string size, overflow flag is set (``V-Flag = 1``)
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Index
-
-###### Post-condition
-``R0``: Character
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | n/a           | Character      |
+| R1       | String        | No change      |
+| R2       | Index         | No change      |
 ***
 
 ***
