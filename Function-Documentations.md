@@ -1,0 +1,245 @@
+# Welcome to the RASM-3 wiki!
+This is a group project that creates a string library. In our class, we use the ARM architecture--from the Raspberry Pi 3 Model B+ provided for the class. Our main driver(start.s) will test our string library.
+
+
+# Function Documentations
+*Note 0: The following functions should be preceded with a ``string_`` when used.*
+*Note 1: ``Rx`` is a register, where ``x`` is the register number.*
+*Note 2: When passing a string, the value in the register is the address in memory.*
+
+---
+### charAt
+- Returns a character at a given index
+- If the requested index is larger than the string size, overflow flag is set (``V-Flag = 1``)
+
+###### Pre-condition
+``R1``: String
+``R2``: Index
+
+###### Post-condition
+``R0``: Character
+---
+
+---
+### concat
+- Concatenates a string at the end of another string
+
+###### Pre-condition
+``R1``: String to Add to
+``R2``: String to Add
+
+###### Post-condition
+``R1``: Concatenated string
+---
+
+---
+### copy
+- Creates a new string that is identical to the input string
+
+###### Pre-condition
+``R1``: String
+
+###### Post-condition
+``R0``: New string
+---
+
+---
+### endsWith
+- Checks whether a string contains a substring that is equal to another string at the end
+
+###### Pre-condition
+``R1``: String to check
+``R2``: Substring
+
+###### Post-condition
+``R0``: Boolean
+---
+
+---
+### equals
+- Checks whether a string is equal to another string
+- Case-sensitive
+
+###### Pre-condition
+``R1``: String A
+``R2``: String B
+
+###### Post-condition
+``R0``: Boolean
+---
+
+---
+### equalsIgnoreCase
+- Checks whether a string is equal to another string
+- Not case-sensitive
+
+###### Pre-condition
+``R1``: String A
+``R2``: String B
+
+###### Post-condition
+``R0``: Boolean
+---
+
+---
+### indexOf_1
+- Returns the index of the first occurrence of a specified character
+
+###### Pre-condition
+``R1``: String
+``R2``: Character
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### indexOf_2
+- Returns the index of the first occurrence of a specified character starting at a given index
+
+###### Pre-condition
+``R1``: String
+``R2``: Character
+``R3``: Starting index
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### indexOf_3
+- Returns the index of the first occurrence of a specified substring
+
+###### Pre-condition
+``R1``: String
+``R2``: Substring
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### lastIndexOf_1
+- Returns the index of the last occurrence of a specified character
+
+###### Pre-condition
+``R1``: String
+``R2``: Character
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### lastIndexOf_2
+- Returns the index of the last occurrence of a specified character starting at a given index
+
+###### Pre-condition
+``R1``: String
+``R2``: Character
+``R3``: Starting index
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### lastIndexOf_3
+- Returns the index of the last occurrence of a specified substring
+
+###### Pre-condition
+``R1``: String
+``R2``: Substring
+
+###### Post-condition
+``R0``: Index
+---
+
+---
+### length
+- Returns the amount of characters in the string
+
+###### Pre-condition
+``R1``: String
+
+###### Post-condition
+``R0``: Length
+---
+
+---
+### print
+- Outputs the string to the terminal
+
+###### Pre-condition
+``R1``: String
+---
+
+---
+### replace
+- Replaces all occurrences of a character with a new character
+
+###### Pre-condition
+``R1``: String
+``R2``: Old character
+``R3``: New character
+---
+
+---
+### startsWith_1
+- Checks if a string starts with a given substring
+
+###### Pre-condition
+``R1``: String
+``R2``: Substring
+
+###### Post-condition
+``R0``: Boolean
+---
+
+---
+### startsWith_2
+- Checks if a string starts with a given substring starting at a given index
+
+###### Pre-condition
+``R1``: String
+``R2``: Substring
+``R3``: Starting index
+
+###### Post-condition
+``R0``: Boolean
+---
+
+---
+### substring_1
+- Returns a string that is a substring of a string between two indexes
+
+###### Pre-condition
+``R1``: String
+``R2``: Starting index
+``R3``: Ending index
+
+###### Post-condition
+``R0``: Substring
+---
+
+---
+### toLowerCase
+- Overwrites the given string with a lowercase version
+
+###### Pre-condition
+``R1``: String
+
+###### Post-condition
+``R1``: Lowercased string
+---
+
+---
+### toUpperCase
+- Overwrites the given string with an uppercase version
+
+###### Pre-condition
+``R1``: String
+
+###### Post-condition
+``R1``: Uppercase string
+---
