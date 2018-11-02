@@ -4,7 +4,9 @@ This is a group project that creates a string library. In our class, we use the 
 
 # Function Documentations
 *Note 0: The following functions should be preceded with a ``string_`` when used.*
+
 *Note 1: ``Rx`` is a register, where ``x`` is the register number.*
+
 *Note 2: When passing a string, the value in the register is the address in memory.*
 
 ---
