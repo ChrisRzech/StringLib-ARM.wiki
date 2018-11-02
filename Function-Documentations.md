@@ -27,6 +27,10 @@
 
 ###### Post-condition
 ``R1``: Concatenated string
+| Register | Pre-condition    | Post-condition      |
+| -------- | ---------------- | ------------------- |
+| R1       | String to add to | Concatenated string |
+| R2       | String to add    | --                  |
 ***
 
 ***
