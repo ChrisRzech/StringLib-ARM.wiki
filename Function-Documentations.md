@@ -11,9 +11,9 @@
 
 | Register | Pre-condition | Post-condition |
 | -------- | ------------- | -------------- |
-| R0       | n/a           | Character      |
-| R1       | String        | No change      |
-| R2       | Index         | No change      |
+| R0       | --            | Character      |
+| R1       | String        | --             |
+| R2       | Index         | --             |
 ***
 
 ***
