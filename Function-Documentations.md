@@ -14,7 +14,6 @@
 
 ``R2``: Index
 
-
 ###### Post-condition
 ``R0``: Character
 ***
