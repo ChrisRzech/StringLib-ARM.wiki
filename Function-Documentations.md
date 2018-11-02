@@ -120,20 +120,12 @@
 ### lastIndexOf_2
 - Returns the index of the last occurrence of a specified character starting at a given index
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Character
-
-``R3``: Starting index
-
-###### Post-condition
-``R0``: Index
-| Register | Pre-condition | Post-condition |
-| -------- | ------------- | -------------- |
-| R0       | --            | Index          |
-| R1       | String        | --             |
-| R2       | Character     | --             |
+| Register | Pre-condition  | Post-condition |
+| -------- | -------------- | -------------- |
+| R0       | --             | Index          |
+| R1       | String         | --             |
+| R2       | Character      | --             |
+| R3       | Starting index | --             |
 ***
 
 
@@ -141,107 +133,92 @@
 ### lastIndexOf_3
 - Returns the index of the last occurrence of a specified substring
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Substring
-
-###### Post-condition
-``R0``: Index
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Index          |
+| R1       | String        | --             |
+| R2       | Substring     | --             |
 ***
 
 ***
 ### length
 - Returns the amount of characters in the string
 
-###### Pre-condition
-``R1``: String
-
-###### Post-condition
-``R0``: Length
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Length         |
+| R1       | String        | --             |
 ***
 
 ***
 ### print
 - Outputs the string to the terminal
 
-###### Pre-condition
-``R1``: String
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R1       | String        | --             |
 ***
 
 ***
 ### replace
 - Replaces all occurrences of a character with a new character
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Old character
-
-``R3``: New character
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R1       | String        | New string     |
+| R2       | Old character | --             |
+| R3       | New character | --             |
 ***
 
 ***
 ### startsWith_1
 - Checks if a string starts with a given substring
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Substring
-
-###### Post-condition
-``R0``: Boolean
+| Register | Pre-condition | Post-condition |
+| -------- | ------------- | -------------- |
+| R0       | --            | Boolean        |
+| R1       | String        | --             |
+| R2       | Substring     | --             |
 ***
 
 ***
 ### startsWith_2
 - Checks if a string starts with a given substring starting at a given index
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Substring
-
-``R3``: Starting index
-
-###### Post-condition
-``R0``: Boolean
+| Register | Pre-condition  | Post-condition |
+| -------- | -------------- | -------------- |
+| R0       | --             | Boolean        |
+| R1       | String         | --             |
+| R2       | Substring      | --             |
+| R3       | Starting index | --             |
 ***
 
 ***
 ### substring_1
 - Returns a string that is a substring of a string between two indexes
 
-###### Pre-condition
-``R1``: String
-
-``R2``: Starting index
-
-``R3``: Ending index
-
-###### Post-condition
-``R0``: Substring
+| Register | Pre-condition  | Post-condition |
+| -------- | -------------- | -------------- |
+| R0       | --             | Substring      |
+| R1       | String         | --             |
+| R2       | Starting index | --             |
+| R3       | Ending index   | --             |
 ***
 
 ***
 ### toLowerCase
 - Overwrites the given string with a lowercase version
 
-###### Pre-condition
-``R1``: String
-
-###### Post-condition
-``R1``: Lowercased string
+| Register | Pre-condition | Post-condition    |
+| -------- | ------------- | ----------------- |
+| R1       | String        | Lowercased string |
 ***
 
 ***
 ### toUpperCase
 - Overwrites the given string with an uppercase version
 
-###### Pre-condition
-``R1``: String
-
-###### Post-condition
-``R1``: Uppercase string
+| Register | Pre-condition | Post-condition    |
+| -------- | ------------- | ----------------- |
+| R1       | String        | Uppercased string |
 ***
