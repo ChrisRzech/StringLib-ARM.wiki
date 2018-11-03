@@ -30,7 +30,7 @@ _start:
         ldreq   R1,=nEqual      @if(R0 == 0) R1 = nEqual
         bl      string_print    @print
 
-        mov     R7,#1
+        mov     R7,#1           @exit program
         svc     0
 .end
 ```
