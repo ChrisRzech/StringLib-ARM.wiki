@@ -5,15 +5,15 @@ This wiki will give documentations for the functions of the string library for A
 <br>
 <br>
 # Important notes
-***Note 0**: A string is made up of contiguous bytes that is terminated by a null terminator ``\0``. The ``.asciz`` directive automatically creates this null terminator; however, the ``.ascii`` directive doesn't--so beware of this.*
+**Note 0**: *A string is made up of contiguous bytes that is terminated by a null terminator ``\0``. The ``.asciz`` directive automatically creates this null terminator; however, the ``.ascii`` directive doesn't--so beware of this.*
 
-***Note 1**: The following functions must be preceded with a ``string_`` when used.*
+**Note 1**: *The following functions must be preceded with a ``string_`` when used.*
 
-***Note 2**: ``Rx`` is a register, where ``x`` is the register number.*
+**Note 2**: *``Rx`` is a register, where ``x`` is the register number.*
 
-***Note 3**: When passing a string, the value in the register is the address in memory.*
+**Note 3**: *When passing a string, the value in the register is the address in memory.*
 
-***Note 4**: A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
+**Note 4**: *A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
 <br>
 <br>
 <br>
