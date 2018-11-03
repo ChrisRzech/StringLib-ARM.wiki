@@ -4,7 +4,7 @@ This wiki will give documentations for the functions of the string library for A
 <br>
 <br>
 <br>
-# Important notes for using functions
+# Important notes
 ***Note 0**: The following functions must be preceded with a ``string_`` when used.*
 
 ***Note 1**: ``Rx`` is a register, where ``x`` is the register number.*
