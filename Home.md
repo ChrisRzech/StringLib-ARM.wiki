@@ -36,7 +36,7 @@ _start:
 ```
 
 ###### Output
-```assembly
+```
 pi@raspberrypi:~/Desktop/RASM-3 $ ./start
 Hello World
 Hi World
