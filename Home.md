@@ -1,8 +1,6 @@
 # RASM-3 Wiki
 This wiki will give documentations for the functions of the string library for ARM assembly.
-\
-\
-\
+<br><br>
 # Important notes for using functions
 ***Note 0**: The following functions must be preceded with a ``string_`` when used.*
 
