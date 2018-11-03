@@ -37,9 +37,7 @@ _start:
 
 ###### Output
 ```
-pi@raspberrypi:~/Desktop/RASM-3 $ ./start
 Hello World
 Hi World
 Not equal!
-pi@raspberrypi:~/Desktop/RASM-3 $
 ```
