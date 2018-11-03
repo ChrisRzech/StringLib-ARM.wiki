@@ -1,4 +1,3 @@
-***
 ### charAt
 - Returns a character at a given index
 - If the requested index is larger than the string length, overflow flag is set (``V-Flag = 1``) and ``\0`` is returned
@@ -8,4 +7,3 @@
 | R0       | --            | Character      |
 | R1       | String        | --             |
 | R2       | Index         | --             |
-***
