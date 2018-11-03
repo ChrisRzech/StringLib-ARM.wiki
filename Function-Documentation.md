@@ -3,6 +3,7 @@
 *Note 1: ``Rx`` is a register, where ``x`` is the register number.*
 
 *Note 2: When passing a string, the value in the register is the address in memory.*
+
 *Note 3: In the pre/post-condition table, a ``--`` means that pre-condition value doesn't affect the function or that the pre-condition will remain the same after the function call.*
 
 ***
