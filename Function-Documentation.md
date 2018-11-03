@@ -1,10 +1,10 @@
 ***Note 0**: The following functions must be preceded with a ``string_`` when used.*
 
-*Note 1: ``Rx`` is a register, where ``x`` is the register number.*
+***Note 1**: ``Rx`` is a register, where ``x`` is the register number.*
 
-*Note 2: When passing a string, the value in the register is the address in memory.*
+***Note 2**: When passing a string, the value in the register is the address in memory.*
 
-*Note 3: A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
+***Note 3**: A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
 
 ***
 ### charAt
