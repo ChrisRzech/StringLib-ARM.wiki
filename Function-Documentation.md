@@ -7,7 +7,7 @@
 ***
 ### charAt
 - Returns a character at a given index
-- If the requested index is larger than the string size, overflow flag is set (``V-Flag = 1``)
+- If the requested index is larger than the string size, overflow flag is set (``V-Flag = 1``) and ``\0`` is returned
 
 | Register | Pre-condition | Post-condition |
 | -------- | ------------- | -------------- |
