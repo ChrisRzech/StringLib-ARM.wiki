@@ -1,4 +1,4 @@
-*Note 0: The following functions must be preceded with a ``string_`` when used.*
+***Note 0**: The following functions must be preceded with a ``string_`` when used.*
 
 *Note 1: ``Rx`` is a register, where ``x`` is the register number.*
 
