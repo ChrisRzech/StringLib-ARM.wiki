@@ -14,6 +14,8 @@ This wiki will give documentations for the functions of the string library for A
 ***Note 3**: A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
 <br>
 <br>
+<br>
+<br>
 # Function usage example
 This example will use two functions: ``string_print`` and ``string_equals``. We will be printing two strings and printing whether they are equal or not.
 
