@@ -1,7 +1,16 @@
 # RASM-3 Wiki
 This wiki will give documentations for the functions of the string library for ARM assembly.
 
-# Function Usage Example
+# Important notes for using functions
+***Note 0**: The following functions must be preceded with a ``string_`` when used.*
+
+***Note 1**: ``Rx`` is a register, where ``x`` is the register number.*
+
+***Note 2**: When passing a string, the value in the register is the address in memory.*
+
+***Note 3**: A ``--`` in the pre-condition column means that the register has no effect on the function. A ``--`` in the post-condition column means that the register value keeps its pre-condition value.*
+
+# Function usage example
 This example will use two functions: ``string_print`` and ``string_equals``. We will be printing two strings and printing whether they are equal or not.
 
 ```assembly
