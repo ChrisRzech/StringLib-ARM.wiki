@@ -1,7 +1,7 @@
 # RASM-3 Wiki
 This wiki will give documentations for the functions of the string library for ARM assembly.
 
-# Function usage Example
+# Function Usage Example
 This example will use two functions: ``string_print`` and ``string_equals``. We will be printing two strings and printing whether they are equal or not.
 
 ```assembly
