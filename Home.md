@@ -1,4 +1,4 @@
-# RASM-3 Wiki
+# StringLib-ARM Wiki
 This wiki will give documentations for the functions of the string library for ARM assembly.
 <br>
 <br>
