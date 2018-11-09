@@ -1,4 +1,4 @@
-### replace
+[Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_replace.s)
 - Replaces all occurrences of a character with a new character
 
 | Register | Pre-condition | Post-condition |
