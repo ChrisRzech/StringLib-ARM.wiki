@@ -1,4 +1,4 @@
-### substring_1
+[Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_substring_1.s)
 - Returns a string that is a substring of a string between two indexes
 
 | Register | Pre-condition  | Post-condition |
