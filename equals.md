@@ -1,4 +1,4 @@
-### equals
+[Implementation](string/string_equals.s)
 - Checks whether a string is equal to another string
 - Case-sensitive
 
