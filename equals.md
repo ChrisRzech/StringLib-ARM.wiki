@@ -1,4 +1,4 @@
-[Implementation](string/string_equals.s)
+[Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_equals.s)
 - Checks whether a string is equal to another string
 - Case-sensitive
 
