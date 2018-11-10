@@ -1,0 +1,1 @@
+[Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_substring_2.s)
