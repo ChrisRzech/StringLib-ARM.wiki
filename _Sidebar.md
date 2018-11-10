@@ -17,5 +17,6 @@
 - [startsWith_1](https://github.com/ChrisRzech/RASM-3/wiki/startsWith_1)
 - [startsWith_2](https://github.com/ChrisRzech/RASM-3/wiki/startsWith_2)
 - [substring_1](https://github.com/ChrisRzech/RASM-3/wiki/substring_1)
+- [substring_2](https://github.com/ChrisRzech/RASM-3/wiki/substring_2)
 - [toLowerCase](https://github.com/ChrisRzech/RASM-3/wiki/toLowerCase)
 - [toUpperCase](https://github.com/ChrisRzech/RASM-3/wiki/toUpperCase)
