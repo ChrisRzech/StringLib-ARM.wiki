@@ -1,4 +1,4 @@
-### equalsIgnoreCase
+[Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_equalsIgnoreCase.s)
 - Checks whether a string is equal to another string
 - Not case-sensitive
 
