@@ -8,6 +8,7 @@
 - [indexOf_1](https://github.com/ChrisRzech/RASM-3/wiki/indexOf_1)
 - [indexOf_2](https://github.com/ChrisRzech/RASM-3/wiki/indexOf_2)
 - [indexOf_3](https://github.com/ChrisRzech/RASM-3/wiki/indexOf_3)
+- [input](https://github.com/ChrisRzech/RASM-3/wiki/input)
 - [lastIndexOf_1](https://github.com/ChrisRzech/RASM-3/wiki/lastIndexOf_1)
 - [lastIndexOf_2](https://github.com/ChrisRzech/RASM-3/wiki/lastIndexOf_2)
 - [lastIndexOf_3](https://github.com/ChrisRzech/RASM-3/wiki/lastIndexOf_3)
