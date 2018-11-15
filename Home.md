@@ -45,8 +45,8 @@ _start:
         bl      string_equals   @R0 = strB == strA
 
         cmp     R0,#0
-        ldrne   R1,=equal       @if(R0 != 0) R1 = equal
-        ldreq   R1,=nEqual      @if(R0 == 0) R1 = nEqual
+        ldrne   R1,=nEqual       @if(R0 != 0) R1 = nEqual
+        ldreq   R1,=equal      @if(R0 == 0) R1 = equal
         bl      string_print    @print
 
         mov     R7,#1           @exit program
@@ -58,5 +58,5 @@ _start:
 ```
 Hello World
 Hi World
-Not equal!
+Equal!
 ```
