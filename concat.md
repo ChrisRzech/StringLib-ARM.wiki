@@ -3,5 +3,6 @@
 
 | Register | Pre-condition    | Post-condition      |
 | -------- | ---------------- | ------------------- |
-| R1       | String to add to | Concatenated string |
+| R0       | --               | Concatenated string |
+| R1       | String to add to | --                  |
 | R2       | String to add    | --                  |
