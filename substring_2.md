@@ -1,5 +1,5 @@
 [Implementation](https://github.com/ChrisRzech/StringLib-ARM/blob/master/string/string_substring_2.s)
-- Returns a string that is a substring of a string between starting from an index to the end
+- Returns a string that is a substring of a string starting from an index to the end
 
 | Register | Pre-condition  | Post-condition |
 | -------- | -------------- | -------------- |
